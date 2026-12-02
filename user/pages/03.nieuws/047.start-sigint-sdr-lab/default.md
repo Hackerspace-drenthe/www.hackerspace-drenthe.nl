@@ -14,8 +14,6 @@ process:
   markdown: true
   twig: false
 ---
-![Aankondigingsbeeld voor het SIGINT & SDR-lab van Hackerspace Drenthe](sigint-sdr-lab.png)
-
 In februari 2027 start Hackerspace Drenthe met het **Signal Intelligence (SIGINT) & Software Defined Radio (SDR)-lab**. Samen ontdekken we wat er in de ether te ontvangen is, hoe radiosignalen werken en wat je ermee kunt doen.
 
 ## Wat zijn SIGINT en SDR?
