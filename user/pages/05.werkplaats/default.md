@@ -1,7 +1,7 @@
 ---
 title: "Werkplaats Coevorden"
 menu: "Werkplaats"
-visible: true
+visible: false
 status: draft
 reviewed_by: ""
 reviewed_at: ""
