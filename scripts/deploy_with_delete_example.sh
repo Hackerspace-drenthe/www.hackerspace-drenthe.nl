@@ -42,7 +42,7 @@ ssh "${LIVE_HOST}" bash -s -- "${LIVE_PATH}" <<'EOF'
   fi
 
   docker compose up -d --force-recreate --renew-anon-volumes grav
-  docker compose exec -T grav php /config/www/bin/grav clear-cache || true
+  docker compose exec -w /app/www/public -T grav php bin/grav clearcache --no-interaction || true
 EOF
 
 python3 scripts/check_live_news_duplicates.py "https://hackerspace-drenthe.nl"
