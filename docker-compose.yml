@@ -11,6 +11,7 @@ services:
     volumes:
       - data:/config/www/user/data
       - accounts:/config/www/user/accounts
+      - config:/config/www/user/config
     restart: unless-stopped
     stop_grace_period: 0s
 
@@ -44,4 +45,6 @@ volumes:
   data:
     driver: ${VOL_DRIVER:-local}
   accounts:
+    driver: ${VOL_DRIVER:-local}
+  config:
     driver: ${VOL_DRIVER:-local}

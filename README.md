@@ -111,7 +111,10 @@ which can duplicate items.
 
 Use a deploy sync with delete semantics and clear cache after deploy.
 The deploy helper also renews the container's anonymous `/config` volume so it uses the newly
-built `user/` tree; the explicitly named `data` and `accounts` volumes are preserved.
+built `user/` tree. It migrates existing private API and security keys into the named `config`
+volume before starting the replacement container. That volume preserves the keys while its
+repository-managed configuration is refreshed on startup; the named `data` and `accounts` volumes
+are also preserved.
 
 ```sh
 LIVE_HOST=user@server \
