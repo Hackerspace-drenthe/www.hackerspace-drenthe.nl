@@ -19,7 +19,7 @@ ssh "${LIVE_HOST}" "
   set -euo pipefail
   cd '${LIVE_PATH}'
   docker compose build --pull grav
-  docker compose up -d --force-recreate grav
+  docker compose up -d --force-recreate --renew-anon-volumes grav
   docker compose exec -T grav php /config/www/bin/grav clear-cache || true
 "
 
