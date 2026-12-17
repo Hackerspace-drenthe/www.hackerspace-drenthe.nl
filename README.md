@@ -21,7 +21,9 @@ Open [http://localhost:8080](http://localhost:8080).
   out of the repo.
 
 `docker-compose.yml` (no `-dev`) is the **production** file — builds an image with `user/` baked
-in and wires up Traefik + SMTP. Don't use it for local testing.
+in and wires up Traefik + SMTP. The image build clears the base image's existing `user/` tree
+before copying the repository version, so removed pages and other files do not survive a rebuild.
+Don't use it for local testing.
 
 ## `user/pages` structure
 
@@ -108,6 +110,11 @@ removed paths) can leave stale folders on the server. Grav then sees both old an
 which can duplicate items.
 
 Use a deploy sync with delete semantics and clear cache after deploy.
+The deploy helper also renews the container's anonymous `/config` volume so it uses the newly
+built `user/` tree. It migrates existing private API and security keys into the named `config`
+volume before starting the replacement container. That volume preserves the keys while its
+repository-managed configuration is refreshed on startup; the named `data` and `accounts` volumes
+are also preserved.
 
 ```sh
 LIVE_HOST=user@server \
