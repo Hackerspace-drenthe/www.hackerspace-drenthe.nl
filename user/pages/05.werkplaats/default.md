@@ -1,12 +1,12 @@
 ---
 title: "Werkplaats Coevorden"
 menu: "Werkplaats"
-visible: false
+visible: true
 status: draft
 reviewed_by: ""
 reviewed_at: ""
 source_title: "Werkplaats Coevorden"
-source_url: "/coevorden"
+source_url: "/werkplaats"
 lead_image: "featured-werkplaats.jpg"
 process:
   markdown: true
