@@ -12,6 +12,8 @@ process:
 
 Ben jij een maker, een hacker, een uitvinder of gewoon nieuwsgierig naar techniek? Of je nu graag programmeert, sleutelt aan elektronica, experimenteert met nieuwe technieken of creatieve projecten wilt realiseren: bij Hackerspace Drenthe vind je de ruimte, de middelen én de mensen om jouw ideeën tot leven te brengen.
 
+<p style="text-align: center; padding: 1rem 0;"><a class="btn" style="background: #007f00; padding: 0.875rem 1.5rem;" target="_blank" href="https://leden.hackerspace-drenthe.nl">Hier kun je je aanmelden</a></p>
+
 ## Samen maken, ontdekken en leren
 
 Hackerspace Drenthe is meer dan een werkplaats. Het is een community van makers, technici, kunstenaars en nieuwsgierige doeners. Een plek waar we kennis delen, elkaar inspireren, experimenteren en samen aan projecten werken.
@@ -52,6 +54,8 @@ Met jouw maandelijkse bijdrage help je mee aan het betalen van de vaste lasten, 
 ## Hoe word je deelnemer?
 
 Aanmelden is eenvoudig. Je kiest de vorm van deelname die bij jou past en geeft een machtiging af voor automatische incasso van je maandelijkse bijdrage.
+
+<p style="text-align: center; padding: 1rem 0;"><a class="btn" style="background: #007f00; padding: 0.875rem 1.5rem;" target="_blank" href="https://leden.hackerspace-drenthe.nl">Hier kun je je aanmelden</a></p>
 
 Na je aanmelding maken we je wegwijs in de space, laten we je kennismaken met de andere deelnemers en helpen we je op weg met het veilig gebruik van onze apparatuur.
 
